@@ -1,3 +1,9 @@
 node_modules/
 bikewatching/
+cv/
+*CV*.pdf
+*cv*.pdf
+*resume*.pdf
+*Resume*.pdf
+.licenses/
 
